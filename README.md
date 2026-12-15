@@ -6,7 +6,7 @@ A monthly P&L, channel/SKU profitability and "why did profit move?" answers for 
 >
 > **Claude integration built in; demo answers generated offline from computed figures.** The live demo's answers come from a deterministic template, not from Claude. The Claude client is written and unit-tested with a fake transport, but it has not been run against the live API (no key was available).
 
-**Live demo:** LIVE_URL_HERE · **Code:** https://github.com/keithnkiwane/ecom-pnl-copilot
+**Live demo:** https://ecom-pnl-copilot-keith-442e.vercel.app · **Code:** https://github.com/keithnkiwane/ecom-pnl-copilot
 
 ![Overview](docs/screenshots/01-overview.png)
 
