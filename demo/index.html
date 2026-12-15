@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewell P&amp;L Copilot · synthetic demo</title>
+<meta name="description" content="Monthly P&L, channel and SKU profitability and cited answers for an ecommerce founder. Synthetic data.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="banner" role="note"><strong>SYNTHETIC DATA</strong><span> · Tidewell Coffee Co. is a fictional brand. Every number here is generated for this demo, not a real business.</span></div>
+  <div class="bar">
+    <div class="brand"><span class="mark">T</span><div><div class="b1">Tidewell Coffee Co.</div><div class="b2">P&amp;L Copilot</div></div></div>
+    <nav id="nav" aria-label="Views"></nav>
+    <label class="picker">Month <select id="month"></select></label>
+  </div>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="foot">
+  Window Dec 2025 – Nov 2026. Refunds land in the month they are issued, so the latest month's refunds are still maturing.
+  <span class="sep">·</span> Numbers are computed by a deterministic Python engine. <a href="https://github.com/keithnkiwane/ecom-pnl-copilot">Code on GitHub</a>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
